@@ -1,0 +1,363 @@
+/* Main Cart Page Styling */
+.cart-page {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2); /* Glassy effect */
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Header */
+h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Cart Item Styling */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15);
+    margin-bottom: 15px;
+    transition: transform 0.2s ease-in-out;
+    flex-wrap: wrap;
+}
+
+.cart-item:hover {
+    transform: scale(1.02);
+    background: rgba(41, 186, 77, 0.9);
+    color: white;
+}
+
+/* Package Name */
+.cart-item h3 {
+    font-size: 20px;
+    margin: 0;
+    color: #222;
+}
+
+/* Price & Details */
+.cart-item p {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Passenger Controls Container */
+.passenger-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Passenger Count */
+.passenger-count {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 12px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+}
+
+/* Plus & Minus Buttons */
+.plus-btn, .minus-btn {
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px solid black;
+    padding: 5px 12px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: background 0.3s ease-in-out;
+}
+
+.plus-btn:hover, .minus-btn:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* Remove Button */
+.remove-btn {
+    background: rgba(255, 77, 77, 0.8);
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s ease-in-out;
+}
+
+.remove-btn:hover {
+    background: rgba(204, 0, 0, 0.9);
+}
+
+/* Book Now Button */
+.book-now-btn {
+    background: rgba(40, 167, 69, 0.9);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    transition: background 0.3s ease-in-out;
+}
+
+.book-now-btn:hover {
+    background: rgba(33, 136, 56, 1);
+}
+
+/* Total Price */
+.tlprice {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 15px;
+    background: rgba(98, 176, 3, 0.852);
+    padding: 12px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-left: 750px;
+}
+
+/* Back Button */
+.back-btn {
+    background: rgba(0, 123, 255, 0.8);
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    display: inline-block;
+    font-weight: bold;
+    transition: background 0.3s ease-in-out;
+}
+
+.back-btn:hover {
+    background: rgba(0, 86, 179, 1);
+}
+
+/* Glassy Effect on Cart Items */
+.cart-item.glassy {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .passenger-controls {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .plus-btn, .minus-btn {
+        padding: 6px 14px;
+    }
+
+    .book-now-btn {
+        font-size: 16px;
+    }
+}
+.cart-image {
+    width: 120px;
+    height: auto;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.payment-section {
+    margin-top: 180px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: left;
+  }
+  
+  .payment-section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .payment-section label {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin: 8px 0;
+    cursor: pointer;
+  }
+  
+  .payment-section input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+    transform: scale(1.2);
+  }
+  
+  .card-details
+  {
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+  }
+  
+  .card-details input
+ {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.8);
+  }
+  
+
+  
+  .card-details input:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  .book-now-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #ff5722, #ff9800);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+  
+  .book-now-btn:hover {
+    background: linear-gradient(45deg, #e64a19, #ff5722);
+    transform: scale(1.05);
+  }
+  .upi-details {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .upi-details h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .upi-details label {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin: 5px 0;
+    gap: 8px;
+    cursor: pointer;
+    color: #333 !important;
+  }
+  
+  .upi-details input[type="radio"] {
+    margin-right: 8px;
+    cursor: pointer;
+    transform: scale(1.1);
+    color: #333 !important;
+  }
+  
+  .upi-details input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #fff;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .upi-details input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  .trip-date-label {
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+  }
+  .trip-date-label:hover
+  {
+    color: #222 !important;
+  }
+  
+  .trip-date-label input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-left: 10px;
+  }
+  
+  .trip-date-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Adds space between label and DatePicker */
+  }
+  
+  .trip-date-label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .date-picker {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    z-index: 9999 !important;
+  }
+  
+  .date-picker:hover {
+    border-color: #007bff; /* Highlight border on hover */
+  }
+  
+  .date-picker:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 91, 179, 0.5);
+  }
+  

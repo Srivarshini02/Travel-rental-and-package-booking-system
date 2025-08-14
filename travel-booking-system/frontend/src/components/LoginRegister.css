@@ -1,0 +1,126 @@
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background with Travel Image */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url('https://source.unsplash.com/1600x900/?travel,landscape') no-repeat center center/cover; 
+  padding: 20px;
+  position: relative;
+}
+
+/* Dark Overlay for Better Readability */
+.auth-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+  z-index: 1;
+}
+
+/* Form Container with Glass Effect */
+.form-container {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.15); /* Glass effect */
+  padding: 2rem;
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Title */
+.title {
+  font-size: 1.8rem;
+  text-align: center;
+  color: #ffffff; /* Bright text */
+  font-weight: 600;
+}
+
+/* Input Fields */
+.input-group {
+  margin-bottom: 1.2rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  transition: all 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+  border-color: #ff7eb3;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 65, 108, 0.4);
+}
+
+/* Toggle Link */
+.toggle-link {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1rem;
+  color: #ff7eb3;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.toggle-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 1.5rem;
+  }
+}

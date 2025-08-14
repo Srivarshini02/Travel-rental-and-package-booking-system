@@ -1,0 +1,118 @@
+/* General Container */
+.accommodation-container {
+  width: 100%;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #000; /* Black background */
+  min-height: 100vh;
+}
+
+/* Title */
+.accommodation-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.2);
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+/* Form Container */
+.grid {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Form Input Fields */
+.accommodation-input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.2);
+}
+
+.accommodation-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.accommodation-input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.3);
+}
+
+/* Add Button */
+.accommodation-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.accommodation-button:hover {
+  background: linear-gradient(to right, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(255, 75, 43, 0.6);
+}
+
+/* Accommodation Grid */
+.accommodation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 20px;
+  width: 75%;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Responsive Grid */
+@media (max-width: 1024px) {
+  .accommodation-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .accommodation-grid {
+    grid-template-columns: repeat(1, 1fr); /* 1 column on mobile */
+  }
+}
+
+/* Accommodation Card */
+.accommodation-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.accommodation-card:hover {
+  transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+

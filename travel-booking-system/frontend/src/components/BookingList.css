@@ -1,0 +1,93 @@
+.Bookings
+{
+  background-color: #000;
+}
+body
+{
+  background-color: #000;
+}
+  .container {
+    max-width: 950px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+    margin-top: 20px;
+    margin-left: 250px;
+    background-color: #000;
+}
+
+.booking-image {
+    width: 100%;  /* Makes sure it fits the container */
+    height: 200px; /* Set a fixed height */
+    object-fit: cover; /* Ensures proper cropping */
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Table Styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  /* Table Header */
+  th {
+    background: rgba(255, 255, 255, 0.15); 
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+  }
+  
+  /* Table Body */
+  td {
+    padding: 12px;
+    text-align: center;
+    color: white;
+    font-size: 16px;
+  }
+  
+  /* Row Hover Effect */
+  tbody tr {
+   
+    transition: background 0.3s ease-in-out;
+  }
+  
+  tbody tr:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.02);
+  }
+  
+  /* Loading & No Data Message */
+  p {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    table {
+      font-size: 14px;
+    }
+    th, td {
+      padding: 8px;
+    }
+  }
+  
+  /* Fade-In Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

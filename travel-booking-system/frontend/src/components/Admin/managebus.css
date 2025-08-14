@@ -1,0 +1,196 @@
+/* Global Styles */
+* {
+  font-family: 'League Spartan', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Background */
+.busbg {
+  background-color: #000 !important;
+}
+
+/* Form Container */
+form {
+ 
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  transition: all 0.3s ease;
+  margin-bottom: 50px;
+}
+
+form:hover {
+  box-shadow: 0px 6px 25px rgba(255, 255, 255, 0.3);
+}
+
+/* Form Inputs and Select */
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  outline: none;
+}
+
+form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Form Button */
+form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: linear-gradient(to right, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(255, 75, 43, 0.6);
+}
+
+/* Bus List Container */
+.bus-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+  padding: 1rem;
+}
+
+/* Glassy Card Design for Bus List */
+.bus-card {
+  background: rgba(255, 255, 255, 0.1); /* transparent background */
+  backdrop-filter: blur(12px); /* background blur */
+  -webkit-backdrop-filter: blur(12px); /* Safari */
+  border-radius: 15px;
+  box-shadow: 0px 6px 20px rgba(255, 255, 255, 0.3);
+  padding: 20px;
+  display: flex;
+  width: 400px;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+}
+
+.bus-card:hover {
+  box-shadow: 0px 8px 30px rgba(255, 255, 255, 0.4);
+  transform: translateY(-5px);
+}
+
+/* Image Styling */
+.bus-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Bus Details */
+.bus-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: white;
+}
+
+.bus-details h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.bus-details p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 3px 0;
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.bus-card button {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  padding: 8px 16px;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.bus-card button:hover {
+  background: linear-gradient(to right, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(255, 75, 43, 0.6);
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Checkbox Group */
+.flex-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.flex-wrap label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.flex-wrap label:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Checkbox Styling */
+.flex-wrap input {
+  accent-color: #ff416c;
+  transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bus-list-container {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  .bus-card img {
+    height: 150px;
+  }
+}

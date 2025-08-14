@@ -1,0 +1,277 @@
+/* Global Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'League Spartan', sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+/* Glassy Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  transition: 0.3s ease-in-out;
+}
+
+.glass:hover {
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Sidebar Filters */
+.filters {
+  width: 550px;
+  padding: 30px;
+  color: white;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.filters h2 {
+  font-size: 22px;
+  text-align: center;
+}
+
+.filters label {
+  font-weight: 500;
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.filters input, .filters select {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+}
+
+.filters input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+.filters input[type="range"] {
+  width: 100%;
+}
+
+/* Calendar */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(255, 255, 255, 0.2);
+}
+
+.calendar-header {
+  grid-column: span 7;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #D13140;
+  margin-bottom: 10px;
+}
+
+.calendar-day {
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #f1f1f1;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calendar-day:hover {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+
+/* Mark Unavailable Days */
+.unavailable-date {
+  background: rgba(255, 0, 0, 0.8);
+  color: white;
+  cursor: not-allowed;
+}
+
+.unavailable {
+  color: red;
+  font-weight: bold;
+}
+
+/* Bus Availability */
+.bus-card .availability {
+  margin-top: 15px;
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 10px;
+}
+
+.date-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffff;
+}
+
+.date-input {
+  padding: 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  width: 160px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: white;
+}
+
+.date-input:focus {
+  border: 1px solid #007bff;
+  outline: none;
+  background: rgba(255, 255, 255, 0.3);
+}
+/* Glassmorphism Styling */
+.packages {
+  text-align: center;
+  padding: 40px 20px;
+  color: #f1f1f1;
+}
+
+.packages h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Grid Layout */
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Glassy Package Card */
+.package-card {
+  background: rgba(117, 6, 6, 0.15);
+  
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  transition: 0.3s ease-in-out;
+  position: relative;
+}
+.package-card:hover {
+  filter: none !important;
+  backdrop-filter: none !important;
+ 
+}
+
+/* Bus Image */
+.package-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+/* Bus Name */
+.package-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+
+/* Bus Details */
+.package-card p {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #ddd;
+}
+
+/* Passenger Input */
+.package-card label {
+  display: block;
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.package-card input {
+  width: 60px;
+  padding: 8px;
+  font-size: 1rem;
+  text-align: center;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  outline: none;
+}
+
+.package-card input:focus {
+  border: 1px solid #007bff;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Book Now Button */
+.book-now {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: rgba(209, 49, 64, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-now:hover {
+  background: rgba(209, 49, 64, 1);
+  box-shadow: 0 4px 8px rgba(209, 49, 64, 0.4);
+  transform: scale(1.05);
+}
+

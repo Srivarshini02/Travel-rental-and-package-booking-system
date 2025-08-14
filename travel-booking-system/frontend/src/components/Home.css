@@ -1,0 +1,304 @@
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #1b1b1b, #444); /* Gradient dark background */
+    color: white;
+    line-height: 1.6;
+}
+
+.main {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    overflow: hidden;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar select,
+.search-bar input,
+.search-bar button {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-bar button {
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background: #0056b3;
+}
+/* Key Features Section */
+.key-features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.feature {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.25);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Popular Packages */
+.popular-packages {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.popular-packages h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #ffffff; /* Clean, modern white text */
+  
+}
+
+
+/* Package Cards */
+.packages-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.package-card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    max-width: 350px;
+    text-align: left;
+    padding: 20px;
+    backdrop-filter: blur(12px);
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+}
+
+.package-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.package-card h3 {
+    font-size: 1.75rem;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #ffffff !important; /* Ensure white text */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Optional for readability */
+}
+
+.package-card p {
+    font-size: 1.75rem;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #e4dfdf !important; /* Ensure white text */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* Optional for readability */
+}
+
+.view-details-btn {
+    background: rgba(255, 100, 100, 0.5);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin-top: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.view-details-btn:hover {
+    background: rgba(255, 50, 50, 0.8);
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: rgba(20, 20, 20, 0.8);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    backdrop-filter: blur(15px);
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.footer-links a {
+    font-size: 1rem;
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: rgba(255, 100, 100, 0.8);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .key-features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .packages-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+}
+.dropdown {
+    position: relative;
+    display: inline-block;
+    z-index: 1000; /* Ensure it stays above other content */
+}
+
+.dropbtn {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dropbtn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Dropdown Content - White Background */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white; /* Ensures white background */
+    min-width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    z-index: 2000; /* Higher value to ensure it's above all elements */
+    border: 1px solid #ddd; /* Subtle border */
+    top: 100%; /* Positions the dropdown below the button */
+    left: 0;
+}
+
+/* Dropdown Buttons */
+.dropdown-content button {
+    background: white; /* Matches dropdown background */
+    color: black; /* Ensures readable text */
+    border: none;
+    width: 100%;
+    padding: 12px 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 16px;
+}
+
+.dropdown-content button:hover {
+    background: rgba(0, 0, 0, 0.1); /* Light gray hover effect */
+}
+
+/* Display dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+  
